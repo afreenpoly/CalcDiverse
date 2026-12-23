@@ -1,4 +1,19 @@
 # <p align="center">✨CalcDiverse✨</p>
+
+## Run this fork locally
+
+Fork of [Rakesh9100/CalcDiverse](https://github.com/Rakesh9100/CalcDiverse) · [Upstream website](https://calcdiverse.netlify.app)
+
+Browse the catalogue at the root or open an individual HTML, CSS and JavaScript calculator under [Calculators](Calculators). Use Python 3 as a static file server.
+
+```sh
+git clone https://github.com/afreenpoly/CalcDiverse.git
+cd CalcDiverse
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Visit [the catalogue](http://127.0.0.1:8000/) or try [2D Distance](http://127.0.0.1:8000/Calculators/2D-Distance-Calculator/). Points (0, 0) and (3, 4) should give 5. Some pages load third-party scripts or fetch external data, so keep a network connection available.
+
 <!-------------------------------------------------------------------------------------------------------------------------------------->
 <div align="center">
 <p>
